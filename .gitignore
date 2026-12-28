@@ -1,0 +1,75 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+.pnpm-store/
+
+# testing
+coverage/
+.nyc_output/
+.vitest/
+
+# next.js
+.next/
+out/
+
+# production
+build/
+dist/
+
+# caches
+.turbo/
+.swc/
+.cache/
+.vite/
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+
+# misc / OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.pem
+*.key
+*.p12
+*.pfx
+
+# debug
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# env files and local secrets
+.env*
+!.env.example
+.envrc
+.npmrc
+*.secret
+secrets/
+
+# vercel
+.vercel/
+
+# typescript
+next-env.d.ts
+
+# editors and local tooling
+.idea/
+.vscode/
+.cursor/
+.claude/
+*.swp
+*.swo
+*~
